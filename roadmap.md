@@ -1,0 +1,66 @@
+# Plan działania: Media Scent Match od pomysłu do premiery
+
+**Data:** 11 grudnia 2026  
+**Status:** plan roboczy dla projektu edukacyjnego  
+**Założenia:** jedna początkująca osoba realizująca projekt, budżet 0 PLN, aplikacja webowa, bez backendu i płatnych integracji na start. Celem jest działające demo na zajęcia, nie bieżące zarabianie. Prowadzący wymaga jednak wskazania możliwej monetyzacji, więc opiszemy ją jako przyszłą opcję, bez wdrażania płatności.
+
+## Kierunek
+
+Główna hipoteza produktu: użytkownik wybiera do pięciu inspiracji (np. utwory, filmy, książki, gry, własny opis lub obraz) i dostaje perfumy pasujące do ich wspólnego nastroju. Dopasowanie ma być wyjaśnione i jawnie subiektywne.
+
+Ty możesz być **główną testerką i użytkowniczką docelową**. Test ma pomóc poprawić działanie i czytelność demonstracji; nie jest badaniem gotowości do płacenia. Dodatkowe osoby z zajęć mogą sprawdzić, czy główny flow jest zrozumiały.
+
+Panel Pop traktujemy jako **wstrzymany, osobny projekt**. Nie nadpisujemy ani nie kasujemy jego plików; cała dalsza praca nad nowym pomysłem odbywa się w `plans/media-scent-match/`.
+
+## Etapy od teraz do premiery
+
+| Etap | Co robimy | Wynik / warunek przejścia |
+|---|---|---|
+| **0. Zamrożenie poprzedniego pomysłu** | Nie dodajemy nowych zadań do Panel Pop. Zachowujemy istniejące pliki bez zmian. | Media Scent Match jest aktywnym projektem; Panel Pop pozostaje archiwalnym folderem, nie jest usuwany. |
+| **1. Ustalenie celu demonstracji** | Opisujemy, co aplikacja ma pokazać: wybór do 5 inspiracji, wspólny vibe, dopasowanie perfum i zrozumiałe uzasadnienie. | Jasny opis funkcji i kryteriów demonstracji; nie zakładamy komercyjnego ICP ani przychodu. |
+| **2. Ręczny test koncepcji** | Przygotowujemy przykładowe moodboardy. Ty sprawdzasz, czy skojarzenia są trafne i jakie inspiracje chcesz móc łączyć. Opinie i polecenia z sieci mogą być ręcznie sprawdzane jako inspiracja, ale wynik tworzymy własnymi słowami i nie traktujemy pojedynczej opinii jako konsensusu. Testujemy też krótkie pytania doprecyzowujące. | Przykładowe dopasowania i uwagi do logiki/czytelności; nie budujemy jeszcze katalogu ani AI. |
+| **3. Zasady danych i praw** | Dla każdej nuty/perfumu zapisujemy źródło i URL. Opinie mogą dostarczyć tropów redakcyjnych, ale nie kopiujemy ich, opisów marketingowych ani cudzych zdjęć. Linkujemy źródła i oddzielamy opinie od potwierdzonych faktów o nutach. Dla obrazów wybieramy własne/licencjonowane assety. | Mała karta źródeł i jasna decyzja, jakie treści wolno pokazać. Jeśli praw do elementu nie da się ustalić, nie trafia do publicznego demo. |
+| **4. Zablokowanie zakresu MVP** | Wybieramy niewielką pulę inspiracji i perfum. Moodboard obsługuje maks. 5 elementów; na początku może korzystać z kuratorowanego katalogu oraz ręcznie opisywanej inspiracji użytkownika. Tagowanie i dopasowanie są regułowe/ręczne, bez kosztownego API. | Jednostronicowa lista „wchodzi / nie wchodzi”. MVP nie obejmuje kont, płatności, automatycznego scrapingu, pełnego katalogu ani automatycznego rozpoznawania obrazów. |
+| **5. Projekt ścieżki i prototypu** | Rozrysowujemy flow: wybór inspiracji → jedno krótkie pytanie o każdą z nich → pytanie o preferowany profil zapachu → podsumowanie vibe'u do korekty → do 3 rekomendacji → uzasadnienie i źródła → feedback. Odpowiedzi można pominąć; logika pytań może być ręcznie przygotowana. Wygląd awatara dopracowujemy później, zgodnie z Twoimi referencjami. | Osoba testująca może doprecyzować wizję bez długiego formularza, poprawić podsumowanie i zrozumieć rekomendację. |
+| **6. Zbudowanie statycznej aplikacji** | Najprostsza wersja webowa: statyczne pliki i mały lokalny zbiór danych (np. JSON), reguły dopasowania, bez kont i backendu. Publikacja na GitHub Pages jest kandydatem na bezpłatny hosting; adres `github.io` wystarczy na pierwszą premierę. | Działający moodboard i wyjaśnione wyniki na telefonie i komputerze, bez płatnych usług. Dobór konkretnego narzędzia/frameworku robimy dopiero przed tym etapem, według Twoich umiejętności. |
+| **7. Testy i poprawki** | Testujesz aplikację jako główna testerka; opcjonalnie prosimy kilka osób z zajęć o wykonanie zadań. Sprawdzamy błędy, niejasne etykiety, źródła i to, czy uzasadnienia są zrozumiałe. | Główny flow działa, dopasowanie jest czytelne i nie ma błędów blokujących prezentację. |
+| **8. Premiera demo na zajęcia** | Publikujemy stronę na bezpłatnym adresie, sprawdzamy ją na telefonie i komputerze oraz przygotowujemy krótką prezentację: problem, sposób dopasowania, źródła, ograniczenia i możliwa przyszła monetyzacja. | Publiczny link lub lokalna wersja gotowa do pokazania; projekt odpowiada wymaganiom prowadzącego. |
+| **9. Poprawki po prezentacji** | Zapisujemy pytania prowadzącego i testerów oraz poprawiamy najważniejsze problemy, jeśli czas pozwala. Możemy rozwinąć projekt, jeśli będzie taka decyzja. | Gotowe demo i podsumowanie dalszych możliwości, w tym opcjonalnego modelu przychodów. |
+
+## Minimalny produkt do premiery
+
+- Jedno główne doświadczenie: moodboard z maksymalnie pięcioma inspiracjami i rekomendacjami perfum do wspólnego nastroju.
+- Do trzech rekomendacji na wynik, każda z krótkim oryginalnym wyjaśnieniem i źródłem faktów o nutach.
+- Jasne oznaczenie, że dopasowanie jest interpretacją kuratorską.
+- Prosty feedback „pasuje / nie pasuje”.
+- Działa na urządzeniach mobilnych i nie wymaga konta.
+- Bez importowania lub automatycznego pobierania recenzji i obrazów z serwisów zewnętrznych. Ręczne czytanie opinii może inspirować redakcję, ale aplikacja nie publikuje cudzych recenzji.
+
+## Czego nie budujemy przed pierwszą premierą
+
+- Faktycznych subskrypcji, tokenów i płatności (można je opisać jako przyszłą opcję monetyzacji).
+- „Nieskończonych” analiz lub płatnego rozpoznawania zdjęć.
+- Automatycznych integracji z Fragrantica, Reddit, IMDb, Filmweb, Steam, Spotify i innymi serwisami.
+- Pełnego katalogu perfum oraz każdego filmu, utworu, książki i gry.
+- Kont, profili społecznościowych, komentarzy i moderacji publicznych list.
+- Własnego backendu, jeśli statyczna strona wystarcza do testu.
+
+## Roboczy czas
+
+To nie jest gwarantowany termin. Na podstawie obecnego zakresu prototyp może wymagać około **24–48 godzin pracy nad statycznym MVP**, do czego dochodzi czas na naukę narzędzi, zebranie danych, testy i późniejszy design. Dla początkującej osoby pracującej dorywczo rozsądniej planować kilka tygodni, a nie obiecywać konkretną datę premiery. Najpierw wykonujemy etapy walidacji; jeśli test ręczny nie przekona użytkowników, oszczędzamy czas na kodowanie.
+
+## [RISKS]
+
+| Ryzyko | Co robimy |
+|---|---|
+| Jesteś jedyną testerką i znasz pomysł od środka | Traktujemy Twoje uwagi jako ważne, lecz zapraszamy też inne osoby z grupy docelowej, które nie współtworzyły koncepcji. |
+| Oczekiwanie, że koncepcja monetyzacji oznacza wdrożenie płatności | Pokazujemy możliwy przyszły model, ale nie dodajemy billing do demonstracji. |
+| Brak praw do opisów, recenzji lub obrazów | Używamy własnych uzasadnień, weryfikowalnych faktów, linków i własnych/licencjonowanych grafik. |
+| Ręczne kuratorowanie staje się zbyt pracochłonne | Zaczynamy od wąskiej puli i mierzymy czas dodania jednego nowego dopasowania. |
+| „Wspólny vibe” wydaje się arbitralny | Pokazujemy konkretne tagi i czynniki dopasowania; zbieramy informację, co nie pasowało. |
+| Pytania przewodnika będą sugerujące lub nużące | Jedno krótkie pytanie na inspirację, jedno o profil zapachu; odpowiedzi można pominąć, a podsumowanie poprawić. |
+| Projekt zaczyna wymagać płatnego AI lub hostingu | Wyłączamy tę funkcję z MVP; nie dokładamy kosztu przed potwierdzeniem wartości. |
+
+## Następny krok
+
+Rozpocząć etap 1–2: wybrać kilka inspiracji do pierwszego moodboardu i ręcznie przygotować przykładowe dopasowania do Twojego testu.

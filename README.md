@@ -6,12 +6,12 @@
 
 ## Raporty
 
-- [kill-the-idea.md](./kill-the-idea.md) — wcześniejszy stress test wariantu komercyjnego; kontekst, nie kryterium zaliczenia.
-- [competitor-audit.md](./competitor-audit.md) — wstępny przegląd podobnych usług i alternatyw.
-- [resource-analysis.md](./resource-analysis.md) — źródła danych, warunki użycia i wykonalność bezpłatnego demo.
-- [mvp-scoping.md](./mvp-scoping.md) — moodboard z maksymalnie pięcioma inspiracjami jako demonstracyjne MVP.
-- [monetization-strategy.md](./monetization-strategy.md) — możliwy przyszły model freemium/afiliacyjny do omówienia na zajęciach; bez wdrażania płatności.
-- [roadmap.md](./roadmap.md) — plan od prototypu do bezpłatnej premiery i prezentacji projektu.
+- [kill-the-idea.md](./docs/kill-the-idea.md) — wcześniejszy stress test wariantu komercyjnego; kontekst, nie kryterium zaliczenia.
+- [competitor-audit.md](./docs/competitor-audit.md) — wstępny przegląd podobnych usług i alternatyw.
+- [resource-analysis.md](./docs/resource-analysis.md) — źródła danych, warunki użycia i wykonalność bezpłatnego demo.
+- [mvp-scoping.md](./docs/mvp-scoping.md) — moodboard z maksymalnie pięcioma inspiracjami jako demonstracyjne MVP.
+- [monetization-strategy.md](./docs/monetization-strategy.md) — możliwy przyszły model freemium/afiliacyjny do omówienia na zajęciach; bez wdrażania płatności.
+- [roadmap.md](./docs/roadmap.md) — plan od prototypu do bezpłatnej premiery i prezentacji projektu.
 
 ## Rekomendacja na teraz
 

@@ -7,7 +7,7 @@
 
 ## Wniosek
 
-**Statyczne demo z małą, ręcznie kuratorowaną biblioteką jest wykonalne za 0 PLN.** Ręczne czytanie opinii może pomóc zrozumieć skojarzenia fanów, ale nie daje podstaw do automatycznego pobierania, przechowywania ani publikowania cudzych treści. Opisy, zdjęcia i recenzje podlegają prawom oraz warunkom serwisów.
+**Statyczne demo z małą, ręcznie kuratorowaną pulą perfum i swobodnym formularzem mediów jest wykonalne za 0 PLN.** Użytkownik może wpisać do trzech tytułów (np. książkę, film, serial, piosenkę lub „inne”), autora/twórcę/wykonawcę i własne skojarzenie; nie utrzymujemy katalogu mediów ani integracji do ich wyszukiwania. Ręczne czytanie opinii może pomóc zrozumieć skojarzenia fanów, ale nie daje podstaw do automatycznego pobierania, przechowywania ani publikowania cudzych treści. Opisy, zdjęcia i recenzje podlegają prawom oraz warunkom serwisów.
 
 Nie budowałbym MVP od zależności na Fragrantica, Filmweb, IMDb, Reddit, Steam lub Spotify. Każde źródło dodaje odrębne ograniczenia; część ma ograniczenia niezgodne z komercyjnym lub interaktywnym serwisem.
 
@@ -80,11 +80,11 @@ Profesjonalna konsultacja licencyjna, API komercyjne, domena i płatne bazy nie 
 
 | Integracja / komponent | Krytyczność | Decyzja |
 |---|---|---|
-| Statyczny katalog ręcznych dopasowań | Krytyczna | Tak, po walidacji koncepcji. |
+| Statyczna, mała pula perfum i formularz własnych inspiracji | Krytyczna | Tak, po walidacji koncepcji; bez gotowego katalogu mediów. |
 | Linki do źródeł z nutami i metadanymi | Krytyczna | Tak; nie kopiować treści ponad zakres licencji. |
 | Fragrantica / Parfumo API | Krytyczna dla szerokiej bazy, ale niedostępność licencji blokuje | Nie implementować bez pisemnie potwierdzonych warunków. |
 | Reddit sentiment | Niepotrzebna do MVP, wysoki risk | Odrzucić na starcie. |
-| IMDb / TMDB / Filmweb | Opcjonalna metadanych; ryzyka licencyjne | Ręcznie podać małą listę tytułów; przed integracją zrobić osobny audyt prawny/warunków. |
+| IMDb / TMDB / Filmweb | Niepotrzebne dla ręcznego formularza; ryzyka licencyjne | Nie integrować w MVP; użytkownik wpisuje tytuły samodzielnie. Ewentualna integracja wymaga osobnego audytu warunków. |
 | Spotify audio features | Niepotrzebna i niedostępna dla nowych aplikacji wg zmian endpointów | Odrzucić; nastroje opisuje kuratorka/użytkownik. |
 | Zdjęcia opakowań/plakaty | Niepotrzebne do sprawdzenia hipotezy | Odrzucić, użyć własnej grafiki. |
 | Konta, social graph, płatności | Poza hipotezą core | Nie budować. |
@@ -104,4 +104,4 @@ Profesjonalna konsultacja licencyjna, API komercyjne, domena i płatne bazy nie 
 
 Możliwy jest budżet 0 PLN **dla ręcznego researchu i prostego statycznego demo**, jeśli nie używa się niedozwolonych API ani cudzych obrazów/tekstów. Budżet 0 nie jest realistycznym założeniem dla legalnej, automatycznej, komercyjnej bazy opinii z wielu serwisów bez umów.
 
-**Następny krok:** przed kodowaniem wybrać małą pulę inspiracji z kilku typów mediów, sprawdzić źródła faktów i przygotować ręczne przykłady do demonstracji.
+**Następny krok:** przed kodowaniem wybrać małą pulę perfum, sprawdzić źródła faktów oraz przetestować formularz, w którym użytkownik wpisuje do trzech własnych mediów i opisuje swoje skojarzenia.

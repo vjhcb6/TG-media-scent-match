@@ -2,15 +2,15 @@
 
 **Data:** 11 grudnia 2026  
 **Status:** zakres demonstracyjnego MVP na projekt edukacyjny  
-**Założenia:** projekt solo, budżet 0 PLN; celem jest działające demo, nie komercyjna walidacja. Design zostanie ustalony później. Inspiracje obejmują muzykę, filmy/seriale, książki i gry; pierwszy prototyp nie powinien integrować wszystkich platform.
+**Założenia:** projekt solo, budżet 0 PLN; celem jest działające demo, nie komercyjna walidacja. Design zostanie ustalony później. Użytkownik sam wpisuje media — np. książkę, film, serial, piosenkę albo własny typ w polu „inne” — zamiast wybierać z gotowego katalogu. Nie integrujemy platform ani nie wyszukujemy automatycznie metadanych.
 
 ## Decyzja produktowa
 
-**Główna obietnica:** „Złóż moodboard z maksymalnie pięciu rzeczy, które lubisz lub które oddają Twój obecny vibe, a dostaniesz perfumy pasujące do wspólnego nastroju.”
+**Główna obietnica:** „Wpisz maksymalnie trzy rzeczy, które lubisz lub które oddają Twój obecny vibe, a dostaniesz perfumy pasujące do ich wspólnego nastroju.”
 
 Ta funkcja **C** jest głównym pomysłem demonstracji: łączy kilka rodzajów inspiracji w jednym wyniku. Nie oznacza to, że od razu należy budować pełne rozpoznawanie obrazów, dowolne importowanie linków i automatyczne analizowanie Internetu.
 
-W MVP główne doświadczenie można przetestować przez ograniczony, jawny zestaw inspiracji i ręcznie przygotowane tagi nastroju. Wartość testowana to: **czy użytkownicy chcą połączyć kilka swoich inspiracji, czy rozpoznają się w wyniku i czy chcą go zachować lub udostępnić?** Nie testujemy jeszcze, czy model wizji komputerowej jest technicznie dobry.
+W MVP użytkownik sam wpisuje tytuł, autora/twórcę/wykonawcę i typ medium (książka, film, serial, piosenka/muzyka albo „inne”). Może też krótko opisać, co mu się z tą pozycją kojarzy. Nie ma gotowej biblioteki mediów, więc można użyć także niszowych lub nowych tytułów. Ponieważ aplikacja nie zna automatycznie każdego wpisanego dzieła, nastrój opiera się na własnej odpowiedzi użytkownika i krótkich pytaniach pomocniczych, a nie na udawanym rozpoznaniu treści. Wartość testowana to: **czy użytkownicy chcą połączyć kilka swoich inspiracji, czy rozpoznają się w wyniku i czy chcą go zachować lub udostępnić?**
 
 ## Hipoteza użytkownika i zadania
 
@@ -20,8 +20,8 @@ To hipoteza, nie potwierdzony JTBD. Użytkownik może być fanem perfum i kultur
 
 ## Core loop
 
-1. Użytkownik wybiera 1–5 inspiracji: początkowo tytuły z ograniczonej biblioteki (np. jeden utwór, film/serial, książka lub gra).
-2. Opcjonalnie dołącza własny obraz albo wybiera obraz dostarczony przez projekt. Na wczesnym teście sam przypisuje mu 1–3 tagi nastroju; aplikacja nie obiecuje automatycznego rozumienia obrazu.
+1. Użytkownik dodaje 1–3 własne inspiracje, wpisując tytuł i autora/twórcę/wykonawcę oraz wybierając typ: książka, film, serial, piosenka/muzyka lub „inne”. Nie musi wybierać z katalogu.
+2. Przy każdej inspiracji może dopisać krótkie skojarzenie lub odpowiedzieć na pytanie o to, co go w niej przyciąga. Aplikacja nie wyszukuje tytułu ani nie obiecuje, że zna jego treść.
 3. Przewodnik pokazuje po jednym krótkim pytaniu do każdej inspiracji, np. „Co najbardziej Cię w tym przyciąga?” lub „Jakie odczucia to w Tobie wywołuje?”. Odpowiedź może być krótka; użytkownik może też pominąć dowolny element.
 4. Przewodnik pyta o preferencje zapachowe, np. unisex/męski/kobiecy styl, lubiane nuty i nuty, których użytkownik nie chce.
 5. Użytkownik widzi podsumowanie odczytanego vibe'u i preferencji — np. „leśny, żywiczny, melancholijny; unisex, bez słodkich nut” — i może je potwierdzić, poprawić lub wrócić do odpowiedzi.
@@ -36,9 +36,9 @@ Wynik jest **subiektywną kuratorską interpretacją**. Aplikacja nie mierzy zap
 
 | Funkcja | Wchodzi? | Minimalna wersja |
 |---|---|---|
-| Wybór kilku inspiracji | Tak | Mały, kuratorowany katalog z co najmniej dwoma typami mediów; 1–5 elementów w moodboardzie. |
-| Obrazy w moodboardzie | Ograniczony test | Lokalny podgląd własnego obrazu lub wybór z własnej/wyraźnie licencjonowanej puli; użytkownik ręcznie zaznacza tagi. Nie pobierać z Pinterest automatycznie. |
-| Synteza wspólnego vibe'u | Tak | Proste reguły/tagi przygotowane ręcznie, bez kosztownego API AI. Wynik pokazuje wspólne tagi. |
+| Wpisywanie kilku inspiracji | Tak | 1–3 dowolne pozycje wpisane przez użytkownika: tytuł, autor/twórca/wykonawca, typ medium (książka, film, serial, piosenka/muzyka lub „inne”) i opcjonalne własne skojarzenie. Bez gotowego katalogu i wyszukiwania zewnętrznego. |
+| Obrazy w moodboardzie | Poza pierwszym MVP | Nie są potrzebne do głównego flow. Nie pobierać obrazów z Pinterest ani innych serwisów. |
+| Synteza wspólnego vibe'u | Tak | Proste reguły/tagi oparte na krótkich odpowiedziach użytkownika; bez kosztownego API AI. Pokazać tagi i pozwolić użytkownikowi je poprawić. |
 | Rekomendacje perfum | Tak | Niewielka, ręcznie opracowana pula perfum z legalnie użytymi faktami o nutach; maks. trzy propozycje. |
 | Wyjaśnienie dopasowania | Tak | Krótki, oryginalny opis uzasadniający wspólne cechy; źródła faktów podlinkowane. |
 | Korekta vibe'u | Tak | Użytkownik może zmienić proponowane tagi przed pokazaniem rekomendacji. |
@@ -64,7 +64,7 @@ Wymóg omówienia monetyzacji można spełnić, przedstawiając ją jako **opcj�
 
 Możliwa przyszła granica:
 
-- **Darmowa wersja:** kilka pełnych moodboardów w okresie rozliczeniowym, do pięciu inspiracji, rekomendacje i wyjaśnienia; bez konta albo z lokalnym zapisem.
+- **Darmowa wersja:** kilka pełnych moodboardów w okresie rozliczeniowym, do trzech własnoręcznie wpisanych inspiracji, rekomendacje i wyjaśnienia; bez konta albo z lokalnym zapisem.
 - **Płatna wersja (hipoteza):** wyższy limit lub pula analiz, historia i wiele zapisanych moodboardów, prywatne kolekcje, dodatkowe filtry i zaawansowane mieszanie; rozpoznawanie własnych obrazów dopiero, gdy jego koszt i prywatność są rozwiązane.
 - **Listy publiczne:** mogą być darmowym mechanizmem odkrywania i udostępniania, ale potrzebują moderacji i jasnych praw do treści. Nie jest oczywiste, że same listy uzasadnią abonament.
 
@@ -74,7 +74,7 @@ Na potrzeby prezentacji nie ustalamy ceny ani limitów jako faktów rynkowych. M
 
 Główna testerka sprawdza, czy:
 
-- potrafi dodać od 1 do 5 inspiracji i dotrzeć do wyniku w ciągu 5 minut;
+- potrafi wpisać od 1 do 3 różnych inspiracji (także spoza ewentualnych przykładów) i dotrzeć do wyniku w ciągu 5 minut;
 - wyświetlone tagi wspólnego nastroju odpowiadają tagom przypisanym do inspiracji;
 - proponowane perfumy mają przynajmniej jedną pasującą nutę lub cechę wskazaną w uzasadnieniu;
 - wyjaśnienie i źródło faktów są widoczne i zrozumiałe;
@@ -95,6 +95,6 @@ Kolega/koleżanka z zajęć może dodatkowo wykonać te same zadania i wskazać 
 
 ## Rekomendacja
 
-**C jest główną funkcją demonstracji.** Koncepcję monetyzacji zachowujemy jako opcję przyszłego rozwoju (np. freemium lub afiliacja), ale automatyczna analiza zdjęć, szeroki katalog, płatności i unlimited nie są wymaganiami MVP.
+**C jest główną funkcją demonstracji.** Użytkownik sam wpisuje maksymalnie trzy dowolne media; nie budujemy katalogu inspiracji. Koncepcję monetyzacji zachowujemy jako opcję przyszłego rozwoju (np. freemium lub afiliacja), ale automatyczna analiza mediów/zdjęć, integracje katalogowe, płatności i unlimited nie są wymaganiami MVP.
 
-**Następny krok:** wybrać małą pulę inspiracji i perfum, a następnie przejść główny flow z osobą testującą.
+**Następny krok:** wybrać małą pulę perfum, przygotować przykładowe wpisy z różnych typów mediów i przejść główny flow z osobą testującą.

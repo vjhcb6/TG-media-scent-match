@@ -20,7 +20,7 @@ Jednocześnie użytkowanie może być sporadyczne: ktoś tworzy moodboard dla da
 ### Teraz — projekt/demo
 
 - Darmowy dostęp do rdzenia; brak kont, płatności i integracji billingowych.
-- Ograniczony katalog, ręczne tagowanie, regułowe dopasowania.
+- Mała, kuratorowana pula perfum, ręczne tagowanie i regułowe dopasowania; media wpisuje użytkownik, bez katalogu inspiracji.
 - Jeśli pokażemy stronę z tierami, oznaczyć płatne pozycje jako koncepcję, nie sprzedawać niewykonanych funkcji.
 
 ### Możliwy model późniejszy: freemium + subskrypcja
@@ -28,7 +28,7 @@ Jednocześnie użytkowanie może być sporadyczne: ktoś tworzy moodboard dla da
 | Element | Free — hipoteza | Premium — hipoteza |
 |---|---|---|
 | Core moodboard | Kilka analiz w miesiącu, aby sprawdzić całą wartość | Wyższy, ale niekoniecznie nieograniczony limit |
-| Liczba inspiracji | Do 5 na board, jeśli koszt analizy na to pozwala | Więcej tylko jeśli użytkownicy tego chcą i wynik pozostaje dobry |
+| Liczba inspiracji | Do 3 dowolnych pozycji wpisanych przez użytkownika | Więcej tylko jeśli użytkownicy tego chcą i wynik pozostaje dobry |
 | Wyniki | Do 3 rekomendacji z wyjaśnieniem | Więcej wariantów, filtry i szczegółowy breakdown |
 | Historia | Brak konta lub krótki lokalny zapis | Zapisane moodboardy, historia i ponowne mieszanie inspiracji |
 | Listy publiczne/prywatne | Podstawowe udostępnienie może wspierać organiczny wzrost | Prywatne kolekcje, organizacja i zarządzanie większą liczbą boards — do sprawdzenia |

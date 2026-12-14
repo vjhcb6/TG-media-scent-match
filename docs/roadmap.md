@@ -6,7 +6,7 @@
 
 ## Kierunek
 
-Główna hipoteza produktu: użytkownik wybiera do pięciu inspiracji (np. utwory, filmy, książki, gry, własny opis lub obraz) i dostaje perfumy pasujące do ich wspólnego nastroju. Dopasowanie ma być wyjaśnione i jawnie subiektywne.
+Główna hipoteza produktu: użytkownik wpisuje maksymalnie trzy własne inspiracje medialne (np. książkę, film, serial, piosenkę albo inny typ medium) i dostaje perfumy pasujące do ich wspólnego nastroju. Podaje tytuł oraz autora/twórcę/wykonawcę; może też dopisać, co go w danej rzeczy przyciąga. Nie korzystamy z gotowego katalogu inspiracji, żeby użytkownik mógł wybrać dowolne media. Dopasowanie ma być wyjaśnione i jawnie subiektywne.
 
 Ty możesz być **główną testerką i użytkowniczką docelową**. Test ma pomóc poprawić działanie i czytelność demonstracji; nie jest badaniem gotowości do płacenia. Dodatkowe osoby z zajęć mogą sprawdzić, czy główny flow jest zrozumiały.
 
@@ -14,14 +14,16 @@ Panel Pop traktujemy jako **wstrzymany, osobny projekt**. Nie nadpisujemy ani ni
 
 ## Etapy od teraz do premiery
 
+**Bieżący status:** etap 3. Zasady danych i praw — w toku. Etap 2. Ręczny test koncepcji pozostaje odłożony. Powstały [regulamin danych i praw](./data-rights-and-sources.md) oraz [szablon karty źródła](./source-card-template.csv); przed przejściem dalej trzeba wypełnić i zweryfikować małą pulę rekordów.
+
 | Etap | Co robimy | Wynik / warunek przejścia |
 |---|---|---|
 | **0. Zamrożenie poprzedniego pomysłu** | Nie dodajemy nowych zadań do Panel Pop. Zachowujemy istniejące pliki bez zmian. | Media Scent Match jest aktywnym projektem; Panel Pop pozostaje archiwalnym folderem, nie jest usuwany. |
-| **1. Ustalenie celu demonstracji** | Opisujemy, co aplikacja ma pokazać: wybór do 5 inspiracji, wspólny vibe, dopasowanie perfum i zrozumiałe uzasadnienie. | Jasny opis funkcji i kryteriów demonstracji; nie zakładamy komercyjnego ICP ani przychodu. |
-| **2. Ręczny test koncepcji** | Przygotowujemy przykładowe moodboardy. Ty sprawdzasz, czy skojarzenia są trafne i jakie inspiracje chcesz móc łączyć. Opinie i polecenia z sieci mogą być ręcznie sprawdzane jako inspiracja, ale wynik tworzymy własnymi słowami i nie traktujemy pojedynczej opinii jako konsensusu. Testujemy też krótkie pytania doprecyzowujące. | Przykładowe dopasowania i uwagi do logiki/czytelności; nie budujemy jeszcze katalogu ani AI. |
+| **1. Ustalenie celu demonstracji** | Opisujemy, co aplikacja ma pokazać: wpisanie do 3 własnych inspiracji medialnych, wspólny vibe, dopasowanie perfum i zrozumiałe uzasadnienie. | Jasny opis funkcji i kryteriów demonstracji; nie zakładamy komercyjnego ICP ani przychodu. |
+| **2. Ręczny test koncepcji** | Przygotowujemy przykładowe moodboardy z maksymalnie trzema dowolnymi, ręcznie wpisanymi mediami. Ty sprawdzasz, czy skojarzenia są trafne, czy pola tytuł/twórca/typ są jasne i czy własny opis wystarcza dla mniej znanych pozycji. Opinie i polecenia z sieci mogą być ręcznie sprawdzane jako inspiracja, ale wynik tworzymy własnymi słowami i nie traktujemy pojedynczej opinii jako konsensusu. Testujemy też krótkie pytania doprecyzowujące. | Przykładowe dopasowania i uwagi do logiki/czytelności; nie budujemy katalogu mediów ani AI. |
 | **3. Zasady danych i praw** | Dla każdej nuty/perfumu zapisujemy źródło i URL. Opinie mogą dostarczyć tropów redakcyjnych, ale nie kopiujemy ich, opisów marketingowych ani cudzych zdjęć. Linkujemy źródła i oddzielamy opinie od potwierdzonych faktów o nutach. Dla obrazów wybieramy własne/licencjonowane assety. | Mała karta źródeł i jasna decyzja, jakie treści wolno pokazać. Jeśli praw do elementu nie da się ustalić, nie trafia do publicznego demo. |
-| **4. Zablokowanie zakresu MVP** | Wybieramy niewielką pulę inspiracji i perfum. Moodboard obsługuje maks. 5 elementów; na początku może korzystać z kuratorowanego katalogu oraz ręcznie opisywanej inspiracji użytkownika. Tagowanie i dopasowanie są regułowe/ręczne, bez kosztownego API. | Jednostronicowa lista „wchodzi / nie wchodzi”. MVP nie obejmuje kont, płatności, automatycznego scrapingu, pełnego katalogu ani automatycznego rozpoznawania obrazów. |
-| **5. Projekt ścieżki i prototypu** | Rozrysowujemy flow: wybór inspiracji → jedno krótkie pytanie o każdą z nich → pytanie o preferowany profil zapachu → podsumowanie vibe'u do korekty → do 3 rekomendacji → uzasadnienie i źródła → feedback. Odpowiedzi można pominąć; logika pytań może być ręcznie przygotowana. Wygląd awatara dopracowujemy później, zgodnie z Twoimi referencjami. | Osoba testująca może doprecyzować wizję bez długiego formularza, poprawić podsumowanie i zrozumieć rekomendację. |
+| **4. Zablokowanie zakresu MVP** | Użytkownik sam wpisuje maks. 3 inspiracje: tytuł, autora/twórcę/wykonawcę i typ medium (książka, film, serial, piosenka/muzyka lub „inne”); może dodać krótką notatkę o swoim skojarzeniu. Nie ma gotowego katalogu mediów. Pula perfum pozostaje mała i kuratorowana; tagowanie i dopasowanie są regułowe/ręczne, bez kosztownego API. | Jednostronicowa lista „wchodzi / nie wchodzi”. MVP nie obejmuje kont, płatności, automatycznego scrapingu, katalogu mediów ani automatycznego rozpoznawania treści. |
+| **5. Projekt ścieżki i prototypu** | Rozrysowujemy flow: wpisanie do 3 inspiracji (tytuł, twórca, typ, opcjonalne własne skojarzenie) → jedno krótkie pytanie o każdą z nich → pytanie o preferowany profil zapachu → podsumowanie vibe'u do korekty → do 3 rekomendacji → uzasadnienie i źródła → feedback. Odpowiedzi można pominąć; logika pytań może być ręcznie przygotowana. Wygląd awatara dopracowujemy później, zgodnie z Twoimi referencjami. | Osoba testująca może doprecyzować wizję bez długiego formularza, poprawić podsumowanie i zrozumieć rekomendację. |
 | **6. Zbudowanie statycznej aplikacji** | Najprostsza wersja webowa: statyczne pliki i mały lokalny zbiór danych (np. JSON), reguły dopasowania, bez kont i backendu. Publikacja na GitHub Pages jest kandydatem na bezpłatny hosting; adres `github.io` wystarczy na pierwszą premierę. | Działający moodboard i wyjaśnione wyniki na telefonie i komputerze, bez płatnych usług. Dobór konkretnego narzędzia/frameworku robimy dopiero przed tym etapem, według Twoich umiejętności. |
 | **7. Testy i poprawki** | Testujesz aplikację jako główna testerka; opcjonalnie prosimy kilka osób z zajęć o wykonanie zadań. Sprawdzamy błędy, niejasne etykiety, źródła i to, czy uzasadnienia są zrozumiałe. | Główny flow działa, dopasowanie jest czytelne i nie ma błędów blokujących prezentację. |
 | **8. Premiera demo na zajęcia** | Publikujemy stronę na bezpłatnym adresie, sprawdzamy ją na telefonie i komputerze oraz przygotowujemy krótką prezentację: problem, sposób dopasowania, źródła, ograniczenia i możliwa przyszła monetyzacja. | Publiczny link lub lokalna wersja gotowa do pokazania; projekt odpowiada wymaganiom prowadzącego. |
@@ -29,7 +31,8 @@ Panel Pop traktujemy jako **wstrzymany, osobny projekt**. Nie nadpisujemy ani ni
 
 ## Minimalny produkt do premiery
 
-- Jedno główne doświadczenie: moodboard z maksymalnie pięcioma inspiracjami i rekomendacjami perfum do wspólnego nastroju.
+- Jedno główne doświadczenie: moodboard z maksymalnie trzema własnoręcznie wpisanymi inspiracjami medialnymi i rekomendacjami perfum do wspólnego nastroju.
+- Dowolne inspiracje: użytkownik wpisuje tytuł i autora/twórcę/wykonawcę oraz wybiera typ (książka, film, serial, piosenka/muzyka lub „inne”); nie musi znaleźć pozycji w katalogu. Krótki opis własnego skojarzenia pomaga dopasować nieznane lub niszowe media.
 - Do trzech rekomendacji na wynik, każda z krótkim oryginalnym wyjaśnieniem i źródłem faktów o nutach.
 - Jasne oznaczenie, że dopasowanie jest interpretacją kuratorską.
 - Prosty feedback „pasuje / nie pasuje”.
@@ -41,7 +44,7 @@ Panel Pop traktujemy jako **wstrzymany, osobny projekt**. Nie nadpisujemy ani ni
 - Faktycznych subskrypcji, tokenów i płatności (można je opisać jako przyszłą opcję monetyzacji).
 - „Nieskończonych” analiz lub płatnego rozpoznawania zdjęć.
 - Automatycznych integracji z Fragrantica, Reddit, IMDb, Filmweb, Steam, Spotify i innymi serwisami.
-- Pełnego katalogu perfum oraz każdego filmu, utworu, książki i gry.
+- Pełnego katalogu perfum ani katalogu filmów, seriali, utworów, książek i innych mediów.
 - Kont, profili społecznościowych, komentarzy i moderacji publicznych list.
 - Własnego backendu, jeśli statyczna strona wystarcza do testu.
 
@@ -63,4 +66,4 @@ To nie jest gwarantowany termin. Na podstawie obecnego zakresu prototyp może wy
 
 ## Następny krok
 
-Rozpocząć etap 1–2: wybrać kilka inspiracji do pierwszego moodboardu i ręcznie przygotować przykładowe dopasowania do Twojego testu.
+Zakończyć etap 3: uzupełnić małą liczbę rekordów perfum w karcie źródła, sprawdzić ich prawa i nadać status `verified` albo `blocked`. Etap 2 oraz budowa MVP pozostają odłożone do czasu zamknięcia zasad danych i praw.

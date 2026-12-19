@@ -4,17 +4,27 @@
 
 **Status:** projekt edukacyjny na zajęcia, nie bieżący plan zarabiania. Celem jest bezpłatne demo webowe dopasowujące perfumy do wspólnego nastroju kilku inspiracji. Opinie i polecenia z internetu mogą być ręcznym źródłem inspiracji redakcyjnej; nie kopiujemy ich ani nie publikujemy jako recenzji produktu. Monetyzacja pozostaje możliwą koncepcją przyszłego rozwoju, zgodnie z wymaganiem prowadzącego; nie wdrażamy teraz płatności.
 
-## Raporty
+## Dokumenty
 
-- [kill-the-idea.md](./docs/kill-the-idea.md) — wcześniejszy stress test wariantu komercyjnego; kontekst, nie kryterium zaliczenia.
-- [competitor-audit.md](./docs/competitor-audit.md) — wstępny przegląd podobnych usług i alternatyw.
-- [resource-analysis.md](./docs/resource-analysis.md) — źródła danych, warunki użycia i wykonalność bezpłatnego demo.
-- [mvp-scoping.md](./docs/mvp-scoping.md) — moodboard z maksymalnie trzema dowolnymi, ręcznie wpisywanymi inspiracjami jako demonstracyjne MVP.
-- [monetization-strategy.md](./docs/monetization-strategy.md) — możliwy przyszły model freemium/afiliacyjny do omówienia na zajęciach; bez wdrażania płatności.
+### Analiza biznesowa
+
+- [kill-the-idea.md](./docs/analiza-biznesowa/kill-the-idea.md) — wcześniejszy stress test wariantu komercyjnego; kontekst, nie kryterium zaliczenia.
+- [competitor-audit.md](./docs/analiza-biznesowa/competitor-audit.md) — wstępny przegląd podobnych usług i alternatyw.
+- [resource-analysis.md](./docs/analiza-biznesowa/resource-analysis.md) — źródła danych, warunki użycia i wykonalność bezpłatnego demo.
+- [mvp-scoping.md](./docs/analiza-biznesowa/mvp-scoping.md) — zakres demonstracyjnego MVP z maksymalnie trzema dowolnymi, ręcznie wpisywanymi inspiracjami.
+- [monetization-strategy.md](./docs/analiza-biznesowa/monetization-strategy.md) — możliwy przyszły model freemium/afiliacyjny do omówienia na zajęciach; bez wdrażania płatności.
+
+### Architektura wizualna
+
+- [visual-architecture-draft.md](./docs/architektura-wizualna/visual-architecture-draft.md) — roboczy kierunek estetyczny, paleta, typografia, układ ekranów i pytania do wykładowcy.
+
+### Pozostałe dokumenty
+
 - [roadmap.md](./docs/roadmap.md) — plan od prototypu do bezpłatnej premiery i prezentacji projektu.
 - [data-rights-and-sources.md](./docs/data-rights-and-sources.md) — zasady danych, praw, źródeł i treści dopuszczonych do publicznego MVP.
 - [source-card-template.csv](./docs/source-card-template.csv) — pusty szablon karty źródła dla każdego rekordu danych.
 - [note-associations-draft.md](./docs/note-associations-draft.md) — roboczy słownik skojarzeń nut, klimatów, vibe'ów i mediów do późniejszego tagowania i testów.
+- [recommendation-engine-plan.md](./docs/recommendation-engine-plan.md) — roboczy plan techniczny algorytmu rekomendacji.
 
 ## Rekomendacja na teraz
 

@@ -4,22 +4,22 @@
 
 ```mermaid
 flowchart LR
-  user["Użytkownik"]
+  U["Użytkownik"]
 
-  subgraph app["Media Scent Match"]
-    web["Interfejs webowy<br/>TBD"]
-    backend["Jedyny backend - monolit<br/>walidacja, dopasowanie, API i dane"]
+  subgraph MSM["Media Scent Match"]
+    WEB["Interfejs webowy"]
+    APP["Monolit - 1 backend<br/>API, walidacja, dopasowanie i dane"]
   end
 
-  store[("Mała baza danych<br/>perfumy, nuty i źródła<br/>TBD")]
-  llm["Opcjonalny serwis LLM<br/>tylko redakcja i embeddingi"]
-  catalog["Opcjonalne zewnętrzne źródło<br/>metadanych zapachów"]
+  DB[("Baza danych MVP<br/>perfumy, nuty i źródła")]
+  LLM["Opcjonalna usługa LLM<br/>redakcja i embeddingi"]
+  SRC["Zewnętrzne źródło metadanych"]
 
-  user -->|"Maksymalnie 3 wpisy i skojarzenia"| web
-  web -->|"HTTPS, protokół TBD"| backend
-  backend -->|"Odczyt i zapis"| store
-  backend -.->|"Opcjonalnie"| llm
-  catalog -.->|"Ręczny lub zatwierdzony import"| backend
+  U -->|"Maksymalnie 3 wpisy i skojarzenia"| WEB
+  WEB -->|"HTTPS, API TBD"| APP
+  APP -->|"Odczyt i zapis"| DB
+  APP -.->|"Opcjonalnie"| LLM
+  SRC -.->|"Ręczny, zatwierdzony import"| APP
 ```
 
 ## Krótkie przepływy danych

@@ -22,7 +22,7 @@
 
 ### Architektura techniczna
 
-- [architecture-c2.md](./docs/architektura-techniczna/architecture-c2.md) — diagram kontenerów C4 poziomu 2, przepływy danych i granice systemu MVP.
+- [architecture-c2.md](./docs/architektura-techniczna/architecture-c2.md) — uproszczony diagram kontenerów, przepływy danych i granice systemu MVP.
 
 ### Pozostałe dokumenty
 

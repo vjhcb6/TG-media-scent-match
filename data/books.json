@@ -1,0 +1,23 @@
+{
+  "schema": "media-scent-match/book-catalog/v1",
+  "items": [
+    {
+      "id": "book-the-great-gatsby",
+      "title": "The Great Gatsby",
+      "creator": "F. Scott Fitzgerald",
+      "tags": ["art_deco", "miasto", "wieczorny", "luksusowy", "smutny", "bergamotka"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Skojarzenie redakcyjne z miejskim szykiem i melancholią."
+    },
+    {
+      "id": "book-call-me-by-your-name",
+      "title": "Call Me by Your Name",
+      "creator": "André Aciman",
+      "tags": ["letni", "romans", "słoneczny", "przytulny", "melancholijny", "srodziemnomorski"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Skojarzenie redakcyjne z latem, relaksem i kończącą się bliskością."
+    }
+  ]
+}

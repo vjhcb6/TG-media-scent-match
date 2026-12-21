@@ -1,0 +1,25 @@
+{
+  "schema": "media-scent-match/other-media-catalog/v1",
+  "items": [
+    {
+      "id": "game-the-last-of-us",
+      "title": "The Last of Us",
+      "creator": "Naughty Dog",
+      "type": "gra",
+      "tags": ["las", "dziki", "mokry_kamien", "deszcz", "survival", "melancholijny", "cieply"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Skojarzenie redakcyjne z wilgotną naturą i emocjonalnym klimatem."
+    },
+    {
+      "id": "game-celeste",
+      "title": "Celeste",
+      "creator": "Maddy Makes Games",
+      "type": "gra",
+      "tags": ["gorski", "energia", "samotny", "cieply", "przytulny", "ciemny"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Skojarzenie redakcyjne z górskim chłodem i emocjonalną determinacją."
+    }
+  ]
+}

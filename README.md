@@ -4,6 +4,14 @@
 
 **Status:** projekt edukacyjny na zajęcia, nie bieżący plan zarabiania. Celem jest bezpłatne demo webowe dopasowujące perfumy do wspólnego nastroju kilku inspiracji. Opinie i polecenia z internetu mogą być ręcznym źródłem inspiracji redakcyjnej; nie kopiujemy ich ani nie publikujemy jako recenzji produktu. Monetyzacja pozostaje możliwą koncepcją przyszłego rozwoju, zgodnie z wymaganiem prowadzącego; nie wdrażamy teraz płatności.
 
+## Architektura na start
+
+Projekt ma działać jako **prosty monolit**: jedna warstwa backendowa odpowiedzialna jednocześnie za wejście użytkownika, normalizację tagów, ranking i przygotowanie odpowiedzi. Frontend i jeden modułowy backend mogą być osobnymi procesami wdrożeniowymi, ale nie dzielimy aplikacji na mikroserwisy ani osobne usługi dla mediów, perfum i rankingu. Dane katalogów i reguły są lokalnymi plikami JSON; z zewnętrznych systemów korzystamy dopiero po osobnym audycie praw i licencji.
+
+Połączenie zewnętrzne zostanie dodane dopiero jako opcjonalna warstwa adapterów wewnątrz monolitu — np. metadane TMDB, MusicBrainz lub Open Library. Adresy API, limity i transformację odpowiedzi powinien ukrywać jeden moduł integracyjny, bez tworzenia osobnego mikroserwisu.
+
+**Przyszłe API i bazy:** po walidacji praw i warunków można dodać ograniczone integracje do TMDB lub IMDb dla metadanych filmów i seriali, MusicBrainz lub Spotify dla metadanych utworów, Open Library dla książek oraz zatwierdzoną bazę produktów perfum. Integracje będą opcjonalnymi adapterami jednego backendu monolitycznego: dane zewnętrzne dostaną cache i status źródła, nie zastąpią ręcznych tagów ani nie będą automatycznie wnioskować o nastroju dzieła. API recenzji i serwisów społecznościowych pozostają poza MVP.
+
 ## Dokumenty
 
 ### Analiza biznesowa

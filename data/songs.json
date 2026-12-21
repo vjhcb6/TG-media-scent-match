@@ -1,0 +1,23 @@
+{
+  "schema": "media-scent-match/song-catalog/v1",
+  "items": [
+    {
+      "id": "song-night-synth",
+      "title": "Synth Night",
+      "creator": "Przykładowa karta redakcyjna",
+      "tags": ["noir", "syntetyczny", "nocny", "miasto", "chlodny", "samotny"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Karta testowa dla utworu o nocnej, elektronicznej atmosferze."
+    },
+    {
+      "id": "song-rainy-ambience",
+      "title": "Deszczowa Cisza",
+      "creator": "Przykładowa karta redakcyjna",
+      "tags": ["deszcz", "cisza", "melancholijny", "intymny", "mokry_kamien"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Karta testowa dla spokojnego utworu ambientowego."
+    }
+  ]
+}

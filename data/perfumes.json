@@ -1,0 +1,55 @@
+{
+  "schema": "media-scent-match/perfume-catalog/v1",
+  "items": [
+    {
+      "id": "perfume-cedar-rain",
+      "name": "Cedrowy Deszcz",
+      "brand": "Katalog redakcyjny - draft",
+      "tags": ["cedr", "mokry_kamien", "las", "chlodny", "melancholijny", "unisex"],
+      "factual_notes": ["cedr", "mokry kamień"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Klimat testowy: deszczowy las i miejskie, chłodne otoczenie."
+    },
+    {
+      "id": "perfume-white-tea-light",
+      "name": "Świetlista Biała Herbata",
+      "brand": "Katalog redakcyjny - draft",
+      "tags": ["biala_herbata", "minimalizm", "czysty", "spokojny", "blisko", "unisex"],
+      "factual_notes": ["biała herbata", "piżmo"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Klimat testowy: cisza, czysta pościel i nowoczesny luksus."
+    },
+    {
+      "id": "perfume-amber-night",
+      "name": "Wieczorna Bursztynowa",
+      "brand": "Katalog redakcyjny - draft",
+      "tags": ["ambra", "tonka", "wieczorny", "cieply", "luksusowy", "gothic", "unisex"],
+      "factual_notes": ["ambra", "tonka"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Klimat testowy: wieczorne wnętrze, złote światło i żywiczny rytuał."
+    },
+    {
+      "id": "perfume-citrus-sun",
+      "name": "Poranna Bergamotka",
+      "brand": "Katalog redakcyjny - draft",
+      "tags": ["bergamotka", "energia", "swiatlo", "czysty", "letni", "unisex"],
+      "factual_notes": ["bergamotka", "biała herbata"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Klimat testowy: poranna energia, eleganckie lobby i chłodna klarowność."
+    },
+    {
+      "id": "perfume-vanilla-library",
+      "name": "Ciepła Księgarska",
+      "brand": "Katalog redakcyjny - draft",
+      "tags": ["wanilia", "cynamon", "cieply", "przytulny", "nostalgiczny", "unisex"],
+      "factual_notes": ["wanilia", "kora cynamonu"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Klimat testowy: stara księgarnia, jesień i domowe ciepło."
+    }
+  ]
+}

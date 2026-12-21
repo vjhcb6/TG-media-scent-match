@@ -1,0 +1,45 @@
+{
+  "schema": "media-scent-match/tag-matching-rules/v1",
+  "version": 1,
+  "tag_aliases": {
+    "cold": ["chlodny", "chlodno"],
+    "rain": ["deszcz", "mokry_kamien"],
+    "forest": ["las", "dziki", "gorski", "cedr", "sosna"],
+    "warm": ["cieply", "cieplo"],
+    "intimate": ["intymny", "blisko", "piżmo"],
+    "melancholic": ["melancholijny", "smutny", "nostalgiczny"],
+    "clean": ["czysty", "minimalizm", "biala_herbata"],
+    "evening": ["wieczorny", "nocny"]
+  },
+  "tag_groups": {
+    "mood": ["chlodny", "cieply", "spokojny", "melancholijny", "elegancki", "romans", "noir", "przytulny", "mroczny", "tajemniczy"],
+    "environment": ["las", "miasto", "deszcz", "mokry_kamien", "beton", "gorski", "letni", "srodziemnomorski"],
+    "scent": ["bergamotka", "biala_herbata", "cedr", "ambra", "tonka", "wanilia", "piżmo", "kakao", "pieprz"]
+  },
+  "weights": {
+    "exact_match": 3,
+    "alias_match": 2,
+    "group_match": 1,
+    "conflict_penalty": -2
+  },
+  "conflict_tags": [
+    ["czysty", "mroczny"],
+    ["letni", "mroczny"],
+    ["minimalizm", "gothic"],
+    ["energia", "melancholijny"]
+  ],
+  "thresholds": {
+    "minimum_score": 3,
+    "strong_match_score": 7,
+    "maximum_recommendations": 3
+  },
+  "ranking": {
+    "score_formula": "sum(exact_match + alias_match + group_match) - abs(conflict_penalty for unique conflicting pairs)",
+    "tie_breakers": ["higher_strong_tag_count", "verified_status", "catalog_id"],
+    "result_limit": 3
+  },
+  "status": {
+    "recommendation_requires": ["draft", "verified"],
+    "exclude": ["blocked"]
+  }
+}

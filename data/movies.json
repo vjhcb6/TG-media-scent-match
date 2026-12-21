@@ -1,0 +1,33 @@
+{
+  "schema": "media-scent-match/movie-catalog/v1",
+  "items": [
+    {
+      "id": "movie-blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "creator": "Denis Villeneuve",
+      "tags": ["noir", "futurystyczny", "chlodny", "deszcz", "beton", "melancholijny", "samotny"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Skojarzenie redakcyjne z bazy; dotyczy klimatu, nie oficjalnej inspiracji zapachowej."
+    },
+    {
+      "id": "movie-in-the-mood-for-love",
+      "title": "In the Mood for Love",
+      "creator": "Wong Kar-wai",
+      "tags": ["romans", "intymny", "wieczorny", "elegancki", "melancholijny", "blisko"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Skojarzenie redakcyjne: bliskość, elegancja i subtelna nostalgia."
+    },
+    {
+      "id": "series-twin-peaks",
+      "title": "Twin Peaks",
+      "creator": "David Lynch",
+      "type": "serial",
+      "tags": ["las", "tajemniczy", "nocny", "cedr", "retro", "mroczny", "gothic"],
+      "source_url": null,
+      "status": "draft",
+      "curation_note": "Przykład serialu z katalogu testowego, nie gotowe znaczenie zapachowe."
+    }
+  ]
+}

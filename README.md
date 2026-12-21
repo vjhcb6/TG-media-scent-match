@@ -16,7 +16,13 @@
 
 ### Architektura wizualna
 
-- [visual-architecture-draft.md](./docs/architektura-wizualna/visual-architecture-draft.md) — roboczy kierunek estetyczny, paleta, typografia, układ ekranów i pytania do wykładowcy.
+- [design-system.md](./docs/architektura-wizualna/design-system.md) — zasady estetyki, typografii, układu, komponentów i dostępności.
+- [tokens.json](./docs/architektura-wizualna/tokens.json) — wartości tokenów projektowych.
+- [design language.pdf](./docs/architektura-wizualna/design%20language.pdf) — referencja wizualnego języka projektowania.
+
+### Architektura techniczna
+
+- [architecture-c2.md](./docs/architektura-techniczna/architecture-c2.md) — diagram kontenerów C4 poziomu 2, przepływy danych i granice systemu MVP.
 
 ### Pozostałe dokumenty
 

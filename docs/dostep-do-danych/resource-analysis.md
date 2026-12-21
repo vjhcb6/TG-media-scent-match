@@ -1,5 +1,7 @@
 # Wstępna analiza zasobów: Media Scent Match
 
+Powiązana dokumentacja: [przepływ danych](./przeplyw-danych.md), [modele danych](./modele-danych.md), [lista źródeł](./zrodla-danych.md).
+
 **Data:** 11 grudnia 2026  
 **Cel:** sprawdzić wykonalność małego projektu solo, przy roboczym założeniu 0 PLN i bez potwierdzonych umów licencyjnych. Nie jest to porada prawna; warunki serwisów mogą się zmieniać i trzeba je ponownie sprawdzić przed publikacją.
 

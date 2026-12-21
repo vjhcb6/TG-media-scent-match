@@ -103,4 +103,4 @@ Przed implementacją katalogu:
 
 To może być świetne, oryginalne demo. Komercyjna rentowność pozostaje hipotezą; przed budową szerokiego produktu trzeba zmierzyć, czy ludzie będą wracać lub klikać dalej.
 
-**Dalszy krok dla aktualnego projektu edukacyjnego:** stosować zakres z [mvp-scoping.md](./mvp-scoping.md) i kolejność prac z [roadmap.md](../roadmap.md). Wskazówka o jednej kategorii dotyczyła wcześniejszego wariantu komercyjnego, nie jest już wymaganiem demonstracji.
+**Dalszy krok dla aktualnego projektu edukacyjnego:** stosować zakres z [mvp-scoping.md](./mvp-scoping.md) i kolejność prac z [roadmap.md](../architektura-biznesowa/roadmap.md). Wskazówka o jednej kategorii dotyczyła wcześniejszego wariantu komercyjnego, nie jest już wymaganiem demonstracji.

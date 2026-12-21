@@ -26,16 +26,23 @@ Połączenie zewnętrzne zostanie dodane dopiero jako opcjonalna warstwa adapter
 
 - [design-system.md](./docs/architektura-wizualna/design-system.md) — zasady estetyki, typografii, układu, komponentów i dostępności.
 - [tokens.json](./docs/architektura-wizualna/tokens.json) — wartości tokenów projektowych.
-- [design language.pdf](./docs/architektura-wizualna/design%20language.pdf) — referencja wizualnego języka projektowania.
+- [design language.pdf](./docs/architektura-wizualna/design%20language.pdf) — referencja wizualnego języka projektowania. Aby usunąć stronę 1: `qpdf --pages "design language.pdf" 2-end -- "design language-no-cover.pdf"`.
 
 ### Architektura techniczna
 
 - [architecture-c2.md](./docs/architektura-techniczna/architecture-c2.md) — uproszczony diagram kontenerów, przepływy danych i granice systemu MVP.
 
+### Dostęp do danych i modele
+
+- [przeplyw-danych.md](./docs/dostep-do-danych/przeplyw-danych.md) — przepływ danych, granice monolitu i zasady dostępu backendu.
+- [modele-danych.md](./docs/dostep-do-danych/modele-danych.md) — encje, relacje, pola filtrowania, grupowania i sortowania zgodne z JSON-ami.
+- [zrodla-danych.md](./docs/dostep-do-danych/zrodla-danych.md) — aktualna lista źródeł oraz planowane, wymagające audytu integracje API i baz.
+- [resource-analysis.md](./docs/dostep-do-danych/resource-analysis.md) — szczegółowe ograniczenia i rekomendacje prawne dla źródeł.
+
 ### Pozostałe dokumenty
 
-- [roadmap.md](./docs/roadmap.md) — plan od prototypu do bezpłatnej premiery i prezentacji projektu.
-- [data-rights-and-sources.md](./docs/data-rights-and-sources.md) — zasady danych, praw, źródeł i treści dopuszczonych do publicznego MVP.
+- [roadmap.md](./docs/architektura-biznesowa/roadmap.md) — plan od prototypu do bezpłatnej premiery i prezentacji projektu.
+- [data-rights-and-sources.md](./docs/architektura-biznesowa/data-rights-and-sources.md) — zasady danych, praw, źródeł i treści dopuszczonych do publicznego MVP.
 - [source-card-template.csv](./docs/source-card-template.csv) — pusty szablon karty źródła dla każdego rekordu danych.
 - [note-associations-draft.md](./docs/note-associations-draft.md) — roboczy słownik skojarzeń nut, klimatów, vibe'ów i mediów do późniejszego tagowania i testów.
 - [recommendation-engine-plan.md](./docs/recommendation-engine-plan.md) — roboczy plan techniczny algorytmu rekomendacji.

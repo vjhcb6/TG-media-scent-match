@@ -166,6 +166,14 @@ Brak konta i synchronizacji. Dane są zapisane lokalnie wyłącznie po świadome
 
 MVP nie ma strony katalogowej ani rozbudowanego panelu filtrów.
 
+### Stack interfejsu i dane
+
+- **Node.js jako jeden backend/monolit** wykonuje filtrowanie rankingu, sortowanie i przygotowanie grup dossier; makiety przekazują mu tylko zatwierdzone wejścia i preferencje.
+- **Tailwind CSS** realizuje responsywne kolumny, odstępy i stany makiet V1–V6.
+- **shadcn/ui** zapewnia spójne formularze, przyciski, dialogi/panele i komunikaty, bez budowania osobnego systemu kontrolek.
+- **Lucide** oznacza akcje, błędy i sukcesy; kolor i ikona nie są jedynym nośnikiem znaczenia.
+- **JSON-y** są źródłem danych statycznych i reguł (`perfumes`, media, `tag_matching_rules`), a nie modelem interfejsu ani automatycznie pobieraną bazą. Filtry odwołują się do ich kanonicznych tagów i statusów, sortowanie do znormalizowanych pól rankingu, a grupowanie do sekcji dossier.
+
 ### Filtry dla rankingu
 
 - Marka: filtr katalogowy, ale nie priorytet V1–V4.

@@ -35,3 +35,12 @@ flowchart LR
 - **Storage:** dane MVP mogą używać małego lokalnego/osadzonego zbioru zgodnie z planem silnika. Produkcyjna baza, cache, retencja i storage plików są `[TBD]`. Wpisy mediów są wejściem, nie katalogiem.
 - **Prawa do danych:** przechowuj tylko zweryfikowane fakty i oryginalne teksty redakcyjne. Zewnętrzne recenzje, scrapowane katalogi, chronione obrazy i dane API runtime są niedozwolone bez potwierdzonych praw i warunków.
 - **Granica AI:** opcjonalny LLM może przekształcać zatwierdzone fakty w tekst lub tworzyć embeddingi. Nie może rankować, wymyślać nut, zmieniać wyników ani zastępować zweryfikowanych źródeł.
+
+## Stack implementacyjny MVP
+
+- **Node.js — jeden backend/monolit:** przyjmuje formularz, waliduje i normalizuje dane, stosuje reguły rankingu oraz zwraca wynik i dossier. Nie tworzy katalogu mediów ani nie wykonuje zależnego od sieci pobierania danych.
+- **Tailwind CSS:** buduje responsywne układy makiet i obsługuje tokeny odstępów, typografii i koloru.
+- **shadcn/ui:** dostarcza dostępne, składowalne elementy interfejsu, takie jak przyciski, pola, tagi i panele, zgodne ze wspólnymi zasadami systemu projektu.
+- **Lucide:** dostarcza jednoznaczne ikony akcji, walidacji i stanu; znaczenie ma zawsze być potwierdzone tekstem lub atrybutem dostępności.
+
+Pliki **JSON** są ręcznie kuratorowanym formatem danych MVP: `data/perfumes.json`, `data/songs.json`, `data/movies.json`, `data/books.json` i `data/other_media.json` opisują ograniczone rekordy, a `data/tag_matching_rules.json` opisuje reguły i progi. JSON-e nie zastępują backendu ani bazy i nie są automatycznie aktualizowane. Backend jedynie odczytuje zatwierdzony schemat, filtruje i sortuje rekordy oraz grupuje dane dossier według faktów, dopasowanych tagów, uzasadnienia i źródeł.
